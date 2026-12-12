@@ -5,7 +5,7 @@
 
 <div align="center">
   <a href="https://github.com/mohamedmagoor">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Mohamed+Magoor;Full-Stack+Software+Engineer+%F0%9F%9A%80;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+Python;From+Pixel-Perfect+UIs+to+Scalable+APIs" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Mohamed+Magoor;Full-Stack+Software+Engineer+%F0%9F%9A%80;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+Python;ERPNext+%E2%80%A2+Frappe+%E2%80%A2+Zoho+CRM;From+Pixel-Perfect+UIs+to+Scalable+APIs" alt="Typing SVG" />
   </a>
 </div>
 
@@ -88,6 +88,21 @@
     </td>
   </tr>
   <tr>
+    <td align="center" width="150"><b>🏢 ERP Development</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Frappe_Framework-0089FF?style=for-the-badge&logo=frappe&logoColor=white" alt="Frappe Framework" />
+      <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=erpnext&logoColor=white" alt="ERPNext" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150"><b>🤝 CRM & Business Apps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Zoho_CRM-E42527?style=for-the-badge&logo=zoho&logoColor=white" alt="Zoho CRM" />
+      <img src="https://img.shields.io/badge/Zoho_Creator-226DB4?style=for-the-badge&logo=zoho&logoColor=white" alt="Zoho Creator" />
+      <img src="https://img.shields.io/badge/Deluge_Script-F0483E?style=for-the-badge&logo=zoho&logoColor=white" alt="Deluge Script" />
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="150"><b>🧰 Tools</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vite,figma,linux,ubuntu&theme=dark" alt="Tools" />
@@ -95,6 +110,54 @@
   </tr>
 </table>
 </div>
+
+<!-- ===================== ERP & BUSINESS ===================== -->
+## 🏢 ERP, CRM & Business Solutions
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://cdn.simpleicons.org/frappe/0089FF" width="22" alt="Frappe" />
+        <img src="https://cdn.simpleicons.org/erpnext/0089FF" width="22" alt="ERPNext" />
+        ERP Development
+      </h3>
+      <p><b>Frappe Framework · ERPNext</b></p>
+      <ul>
+        <li>Building custom apps, DocTypes and modules on the Frappe Framework</li>
+        <li>Customizing ERPNext workflows, forms, print formats and reports</li>
+        <li>Writing server scripts, client scripts and hooks in Python & JavaScript</li>
+        <li>Integrating ERPNext with external systems through REST APIs</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <img src="https://cdn.simpleicons.org/zoho/E42527" width="22" alt="Zoho" />
+        CRM & Business Applications
+      </h3>
+      <p><b>Zoho CRM · Zoho Creator</b></p>
+      <ul>
+        <li>Configuring Zoho CRM modules, layouts, blueprints and automation rules</li>
+        <li>Building low-code business apps with Zoho Creator</li>
+        <li>Automating processes with Deluge scripts, workflows and custom functions</li>
+        <li>Connecting Zoho apps with third-party services via APIs & webhooks</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### 📈 Business Analysis
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Requirements_Gathering-21262D?style=for-the-badge&logo=googleforms&logoColor=00D9FF" alt="Requirements Gathering" />
+  <img src="https://img.shields.io/badge/Process_Analysis-21262D?style=for-the-badge&logo=diagramsdotnet&logoColor=A855F7" alt="Process Analysis" />
+  <img src="https://img.shields.io/badge/Client_Communication-21262D?style=for-the-badge&logo=googlemeet&logoColor=00C853" alt="Client Communication" />
+  <img src="https://img.shields.io/badge/Solution_Design-21262D?style=for-the-badge&logo=miro&logoColor=FFD02F" alt="Solution Design" />
+</p>
+
+I have experience understanding business processes, communicating with clients, gathering and analyzing requirements, and translating business needs into practical technical solutions.
+
+> 💡 I'm always looking to build reliable software solutions that bridge the gap between business and technology.
 
 <!-- ===================== CS FUNDAMENTALS ===================== -->
 ### 🧠 Computer Science Fundamentals
