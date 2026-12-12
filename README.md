@@ -1,16 +1,16 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7F5AF0,100:A855F7&height=230&section=header&text=Mohamed%20Magoor&fontSize=62&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Software%20Engineer&descSize=20&descAlignY=56" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7F5AF0,100:A855F7&height=230&section=header&text=Mohamed%20Magoor&fontSize=62&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Software%20Engineer%20%7C%20ERP%20%26%20CRM%20Developer&descSize=20&descAlignY=56" width="100%" alt="Header" />
 </div>
 
 <div align="center">
   <a href="https://github.com/mohamedmagoor">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Mohamed+Magoor;Full-Stack+Software+Engineer+%F0%9F%9A%80;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+Python;ERPNext+%E2%80%A2+Frappe+%E2%80%A2+Zoho+CRM;From+Pixel-Perfect+UIs+to+Scalable+APIs" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Mohamed+Magoor;Full-Stack+Software+Engineer+%F0%9F%9A%80;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;FastAPI+%E2%80%A2+PostgreSQL+%E2%80%A2+Python;ERP+%26+CRM+Developer+%F0%9F%8F%A2;ERPNext+%E2%80%A2+Frappe+%E2%80%A2+Zoho+CRM;From+Pixel-Perfect+UIs+to+Scalable+APIs" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
-  <b>Software Engineer @Azzrk</b> · I build complete products end to end: fast, accessible UIs on the front, clean and secure APIs on the back.
+  <b>Full-Stack Software Engineer @Azzrk</b> · <b>ERP & CRM Developer</b> · <b>Business Analyst</b><br/>I build complete products end to end: fast, accessible UIs on the front, clean and secure APIs on the back.
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@
 
 <div align="center">
   <a href="https://www.magoor.online/" target="_blank">
-    <img src="./assets/about-me.svg" width="100%" alt="Mohamed Magoor: Full-Stack Software Engineer at Azzrk. Frontend: React 19, Next.js, TypeScript. Backend: FastAPI, Python, PostgreSQL. Currently building GIS applications with React 19 and the ArcGIS Maps SDK. BIS student at Tanta University and ITI graduate." />
+    <img src="./assets/about-me.svg" width="100%" alt="Mohamed Magoor: Full-Stack Software Engineer at Azzrk and ERP &amp; CRM Developer (Frappe, ERPNext, Zoho). Frontend: React 19, Next.js, TypeScript. Backend: FastAPI, Python, PostgreSQL. Currently building GIS applications with React 19 and the ArcGIS Maps SDK. BIS student at Tanta University and ITI graduate." />
   </a>
 </div>
 
